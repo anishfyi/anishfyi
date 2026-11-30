@@ -23,7 +23,7 @@ I'm an infrastructure engineer at [Chert](https://www.trychert.com), in Y Combin
 
 **[querion](https://velofy.co/open-source/querion/)** · A read-only analyst: ask a Postgres database in plain English, get the number, a table and the Structured Query Language (SQL) it ran. [Docs](https://velofy.co/querion/) · [Source](https://github.com/anishfyi/querion)
 
-From Velofy: [Troy](https://troy.velofy.co), a Chromium browser your agent joins already signed in · [terbium](https://velofy.co/terbium/), documents into rows · [glep](https://velofy.co/glep/), indexed search for coding agents · [Kestrel](https://kestrel.velofy.co), [Numera](https://numera.velofy.co) and [Whiteboard](https://whiteboard.velofy.co). Latest from the lab: [Zero-days found by AI](https://velofy.co/journal/zero-days-found-by-ai/).
+From Velofy: [Troy](https://troy.velofy.co), a Chromium browser your agent joins already signed in · [terbium](https://velofy.co/terbium/), documents into rows · [glep](https://velofy.co/glep/), indexed search for coding agents · [Dexter](https://dexter.velofy.co/), a terminal coding agent and multi-agent harness · [Numera](https://numera.velofy.co) and [Whiteboard](https://whiteboard.velofy.co). Latest from the lab: [Zero-days found by AI](https://velofy.co/journal/zero-days-found-by-ai/).
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="header/section-upstream-dark.svg"><img src="header/section-upstream-light.svg" alt="Merged upstream" width="100%" height="64"></picture>
 
