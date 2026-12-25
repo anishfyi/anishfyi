@@ -17,6 +17,10 @@ I'm an infrastructure engineer at [Chert](https://www.trychert.com), in Y Combin
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="header/section-open-source-dark.svg"><img src="header/section-open-source-light.svg" alt="Open source" width="100%" height="64"></picture>
 
+**[Fastdive](https://fastdive.velofy.co/)** · A voice companion for the Mac: it listens, sees your screen when you ask, does the work and talks back, through your own Claude Code. [Source](https://github.com/velofy/fastdive)
+
+<a href="https://www.producthunt.com/products/fastdive?launch=fastdive"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.producthunt.com/widgets/embed-image/v1/top-post-badge.svg?post_id=1379516&amp;theme=dark&amp;period=daily"><img src="https://api.producthunt.com/widgets/embed-image/v1/top-post-badge.svg?post_id=1379516&amp;theme=light&amp;period=daily" alt="Fastdive, #5 Product of the Day on Product Hunt, December 24, 2026" width="250" height="54"></picture></a>
+
 **[curl_reap](https://anishfyi.com/projects/curl_reap/)** · Python scraping with a browser-exact Transport Layer Security (TLS) handshake, self-healing selectors and a concurrent crawler. [Docs](https://velofy.co/curl_reap/) · [Source](https://github.com/anishfyi/curl_reap)
 
 **[trove](https://anishfyi.com/projects/trove/)** · Repository index and session memory for coding agents, kept as plain files. [Docs](https://velofy.co/trove/) · [Source](https://github.com/anishfyi/trove)
